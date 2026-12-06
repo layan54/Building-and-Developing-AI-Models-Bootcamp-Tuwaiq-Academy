@@ -1,6 +1,6 @@
 # Building and Developing AI Models Bootcamp — Tuwaiq Academy
 
-Projects and assignments from the **Building and Developing AI Models Bootcamp** at **Tuwaiq Academy**.
+Projects from the **Building and Developing AI Models Bootcamp** at **Tuwaiq Academy**.
 
 ## Projects
 
