@@ -7,3 +7,4 @@ Projects from the **Building and Developing AI Models Bootcamp** at **Tuwaiq Aca
 | Project | Type | Folder |
 |---|---|---|
 | Customer Next-Month Spending Prediction | Regression | [customer-spending-regression](./customer-spending-regression) |
+| Customer High-Spender Prediction | Classification | [customer-high-spender-classification](./customer-high-spender-classification) |
