@@ -1,8 +1,5 @@
 # Customer Next-Month Spending Prediction — Regression
 
-**Tuwaiq Academy — Building and Developing AI Models Bootcamp**
-Supervised Learning Assignment — Regression Project
-
 ## Problem Statement
 
 An e-commerce company wants to estimate **how much each customer will spend next month (October 2026)**.
