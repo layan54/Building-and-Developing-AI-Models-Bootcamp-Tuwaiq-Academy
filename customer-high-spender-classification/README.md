@@ -1,8 +1,5 @@
 # Customer High-Spender Prediction — Classification
 
-**Tuwaiq Academy — Building and Developing AI Models Bootcamp**
-Supervised Learning Assignment — Classification Project
-
 ## Problem Statement
 
 An e-commerce company wants to know **whether each customer will become a high spender next month (October 2026)**.
